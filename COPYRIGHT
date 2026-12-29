@@ -1,0 +1,5 @@
+RTF codec derived from LiuXin-alpha and Calibre.
+RTF implementation: Copyright 2008 Kovid Goyal <kovid at kovidgoyal.net>.
+Character sanitation helpers: Copyright 2010 sengian <sengian1@gmail.com>.
+Existing notices are retained in the extracted implementations.
+Distributed under GPL-3.0-only; see LICENSE.
