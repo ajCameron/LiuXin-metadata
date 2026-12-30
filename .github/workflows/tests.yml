@@ -13,6 +13,6 @@ jobs:
           python-version: '3.14'
       - uses: ./.github/actions/testing-helper
         with:
-          revision: c2b1d5b3b25c6ba933f702d50c696f86a7f8d070
+          revision: af5c63bef06d480c896d8176db50679a0001ccf8
       - run: python -m pip install .
       - run: python -m liuxin_testing run -- python -m pytest -q
